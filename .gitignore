@@ -1,0 +1,9 @@
+*.deb
+*.apk
+*.out
+*.log
+*.cmd
+.DS_Store
+android-app/.conf/
+android-app/build/
+*.idsig
