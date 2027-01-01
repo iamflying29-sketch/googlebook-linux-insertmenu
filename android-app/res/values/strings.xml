@@ -1,1 +1,6 @@
-PLACEHOLDER-STRINGS
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Insert Bridge</string>
+    <string name="service_description">Watches for the insert key in Linux apps and opens the real Gboard insert menu.</string>
+    <string name="service_summary">Opens the insert menu in Linux apps</string>
+</resources>
